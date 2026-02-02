@@ -1,0 +1,29 @@
+Category,Amount,Type,Date
+Revenue,1200000,Income,2024-01-31
+Revenue,1350000,Income,2024-02-28
+Revenue,1400000,Income,2024-03-31
+Salaries,400000,Expense,2024-01-31
+Salaries,400000,Expense,2024-02-28
+Salaries,400000,Expense,2024-03-31
+Rent,50000,Expense,2024-01-31
+Rent,50000,Expense,2024-02-28
+Rent,50000,Expense,2024-03-31
+Utilities,25000,Expense,2024-01-31
+Utilities,28000,Expense,2024-02-28
+Utilities,27000,Expense,2024-03-31
+Marketing,80000,Expense,2024-01-31
+Marketing,90000,Expense,2024-02-28
+Marketing,85000,Expense,2024-03-31
+Raw Materials,300000,Expense,2024-01-31
+Raw Materials,320000,Expense,2024-02-28
+Raw Materials,340000,Expense,2024-03-31
+Equipment Maintenance,40000,Expense,2024-01-31
+Equipment Maintenance,35000,Expense,2024-02-28
+Equipment Maintenance,45000,Expense,2024-03-31
+Accounts Receivable,500000,Asset,2024-03-31
+Inventory,800000,Asset,2024-03-31
+Equipment,2000000,Asset,2024-03-31
+Cash,300000,Asset,2024-03-31
+Accounts Payable,200000,Liability,2024-03-31
+Short-term Loan,400000,Liability,2024-03-31
+Long-term Loan,1000000,Liability,2024-03-31
